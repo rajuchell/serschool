@@ -1,7 +1,8 @@
 
 import React, { useState } from 'react';
 import { Menu, X, ArrowRight } from 'lucide-react';
-import logo from "../assets/logo.png";
+import logo from "../assets/logo.jpg";
+
 interface NavbarProps {
   onNavigate?: (page: string) => void;
   currentPage?: string;
@@ -90,7 +91,8 @@ const Navbar: React.FC<NavbarProps> = ({ onNavigate, currentPage = 'home' }) => 
           }}
         >
            {/* SVG Logo Icon matching Footer */}
-           <div className="relative w-10 h-10 flex-shrink-0">
+           <div class="relative w-[8.5rem] h-10 flex-shrink-0 logo-width">
+
                 <img 
                                              src={logo}
                                              alt="World Map" 
@@ -98,10 +100,10 @@ const Navbar: React.FC<NavbarProps> = ({ onNavigate, currentPage = 'home' }) => 
                                            />
            </div>
            
-           <div className="flex flex-col leading-none justify-center">
+           {/* <div className="flex flex-col leading-none justify-center">
              <span className="text-3xl font-serif font-bold text-[#0EA5E9] tracking-tight">SRE</span>
              <span className="text-[9px] tracking-[0.2em] text-gray-400 uppercase font-medium mt-0.5">Independent PU College</span>
-           </div>
+           </div> */}
         </div>
 
         {/* Desktop Menu */}

@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Facebook, Instagram, Youtube, Globe, MapPin, Phone, Mail, ArrowRight } from 'lucide-react';
-
+import logo from "../assets/logo.jpg";
 const Footer: React.FC = () => {
   return (
     <footer className="bg-black text-white pt-16 pb-8 relative overflow-hidden font-sans" id="contact">
@@ -24,25 +24,17 @@ const Footer: React.FC = () => {
         <div className="flex flex-col md:flex-row justify-between items-center border-b border-gray-800 pb-12 mb-12 gap-8 md:gap-0">
             {/* Logo Section */}
             <div className="flex items-center gap-4">
-               {/* Icon */}
-               <div className="relative w-12 h-12 flex-shrink-0">
-                  <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
-                     {/* Star */}
-                     <path d="M20 10 L23 18 L32 18 L25 24 L27 32 L20 27 L13 32 L15 24 L8 18 L17 18 Z" fill="#0EA5E9" />
-                     {/* Person Silhouette */}
-                     <circle cx="50" cy="25" r="8" fill="#0EA5E9" />
-                     <path d="M50 35 Q 65 35 80 15" stroke="#0EA5E9" strokeWidth="6" strokeLinecap="round" />
-                     <path d="M50 35 Q 35 35 20 15" stroke="#0EA5E9" strokeWidth="6" strokeLinecap="round" />
-                     <path d="M50 35 L 50 65" stroke="#0EA5E9" strokeWidth="6" strokeLinecap="round" />
-                     <path d="M50 65 L 75 90" stroke="#0EA5E9" strokeWidth="6" strokeLinecap="round" />
-                     <path d="M50 65 L 35 85" stroke="#0EA5E9" strokeWidth="6" strokeLinecap="round" />
-                  </svg>
-               </div>
-               {/* Vertical Separator */}
-               <div className="h-10 w-[2px] bg-[#0EA5E9] rounded-full opacity-50"></div>
-               {/* Text */}
-               <span className="text-5xl font-serif font-bold text-[#0EA5E9] tracking-tight leading-none">SRE</span>
-            </div>
+  
+  <div className="relative w-[8.5rem] h-10 flex-shrink-0 logo-width">
+    <img 
+      src={logo}
+      alt="SRE Logo" 
+      className="w-full h-full object-contain"
+    />
+  </div>
+
+</div>
+
 
             {/* Social Media Section */}
             <div className="flex flex-col sm:flex-row items-center gap-6">
