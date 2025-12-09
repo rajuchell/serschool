@@ -16,14 +16,29 @@ import {
 } from 'lucide-react';
 import Testimonials from './Testimonials';
 import AdmissionCta from './AdmissionCta';
-
+import library from "../assets/library.jpg";
+import library1 from "../assets/campusmain.jpeg";
+import library2 from "../assets/campusnew.jpeg";
+import digital from "../assets/digital.jpg";
+import camera from "../assets/camera.jpg";
+import gallery1 from "../assets/gallery1.jpeg";
+import gallery2 from "../assets/gallery2.jpeg";
+import gallery3 from "../assets/gallery3.jpeg";
+import gallery4 from "../assets/gallery4.jpeg";
+import life from "../assets/life.jpeg";
+import activity1 from "../assets/activity1.jpg";
+import activity2 from "../assets/activity2.jpg";
+import activity3 from "../assets/activity3.jpg";
+import activity4 from "../assets/activity4.jpg";
+import activity5 from "../assets/activity5.jpg";
+import activity6 from "../assets/activity6.jpg";
 const CampusLife: React.FC = () => {
   const facilities = [
-    { title: "Digital Classrooms", desc: "Smart boards & structured seating for enhanced learning experience", icon: <Monitor className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1577896337349-c1731d59846f?auto=format&fit=crop&q=80&w=600" },
+    { title: "Digital Classrooms", desc: "Smart boards & structured seating for enhanced learning experience", icon: <Monitor className="w-6 h-6" />, img: digital},
     { title: "Science Laboratories", desc: "Modern equipment for physics, chemistry & biology experiments", icon: <FlaskConical className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=600" },
     { title: "Library & Reading Hall", desc: "Quiet, resource-rich space for focused study and research", icon: <Library className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&q=80&w=600" },
     { title: "Computer Labs", desc: "ICT-enabled research & project learning facilities", icon: <Laptop className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600" },
-    { title: "CCTV & Safety", desc: "24x7 surveillance ensuring clean and safe campus environment", icon: <Cctv className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1504384308090-c54be3852f92?auto=format&fit=crop&q=80&w=600" },
+    { title: "CCTV & Safety", desc: "24x7 surveillance ensuring clean and safe campus environment", icon: <Cctv className="w-6 h-6" />, img: camera },
     { title: "Study Zones", desc: "Peaceful spots designed for after-class work and reflection", icon: <Armchair className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=600" },
   ];
 
@@ -35,11 +50,19 @@ const CampusLife: React.FC = () => {
   ];
 
   const galleryImages = [
-    "https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&q=80&w=600",
-    "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&q=80&w=600",
-    "https://images.unsplash.com/photo-1544531586-fde5298cdd40?auto=format&fit=crop&q=80&w=600",
-    "https://images.unsplash.com/photo-1427504746696-ea5abc71a380?auto=format&fit=crop&q=80&w=600"
+    gallery1,
+    gallery2,
+    gallery3,
+    gallery4
   ];
+  const activityImages = [
+  activity1,
+  activity2,
+  activity3,
+  activity4,
+  activity5,
+  activity6
+];
 
   return (
     <div className="bg-white font-sans animate-in fade-in duration-700">
@@ -78,7 +101,7 @@ const CampusLife: React.FC = () => {
                  {/* Smaller Side Images */}
                  <div className="lg:col-span-1 h-64 lg:h-72 rounded-3xl overflow-hidden shadow-xl border-[4px] border-white/20 hover:border-white/40 transition-all duration-500 group animate-scale delay-300">
                     <img 
-                      src="https://images.unsplash.com/photo-1507842217343-583bb7260b66?auto=format&fit=crop&q=80&w=600" 
+                      src= {library} 
                       alt="Library" 
                       className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" 
                     />
@@ -86,7 +109,7 @@ const CampusLife: React.FC = () => {
                  
                  <div className="lg:col-span-1 h-64 lg:h-72 rounded-3xl overflow-hidden shadow-xl border-[4px] border-white/20 hover:border-white/40 transition-all duration-500 group animate-scale delay-400">
                     <img 
-                      src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=600" 
+                      src={library1}
                       alt="Lab" 
                       className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" 
                     />
@@ -102,7 +125,7 @@ const CampusLife: React.FC = () => {
                  {/* Image Collage Left */}
                  <div className="w-full lg:w-1/2 relative animate-on-scroll">
                      <div className="w-full h-[400px] rounded-[2.5rem] overflow-hidden shadow-2xl group">
-                         <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800" alt="Campus Life" className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" />
+                         <img src={library2} alt="Campus Life" className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" />
                      </div>
                      <div className="absolute -bottom-10 -right-4 w-48 h-32 rounded-2xl overflow-hidden border-4 border-white shadow-lg hidden md:block animate-on-scroll delay-200">
                          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&q=80&w=400" alt="Detail" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
@@ -197,12 +220,17 @@ const CampusLife: React.FC = () => {
                </div>
 
                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                   {[1,2,3,4,5,6].map((i) => (
-                       <div key={i} className={`h-64 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow animate-scale delay-${(i % 3)*100}`}>
-                           <img src={`https://picsum.photos/600/400?random=${30+i}`} alt="Activity" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
-                       </div>
-                   ))}
-               </div>
+  {activityImages.map((img, i) => (
+    <div key={i} className={`h-64 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow animate-scale delay-${(i % 3)*100}`}>
+      <img 
+        src={img} 
+        alt={`Activity ${i}`} 
+        className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" 
+      />
+    </div>
+  ))}
+</div>
+
            </div>
        </div>
 
@@ -265,7 +293,7 @@ const CampusLife: React.FC = () => {
                    </div>
                    <div className="w-full lg:w-1/2 order-1 lg:order-2 animate-on-scroll delay-200">
                        <div className="rounded-[2.5rem] overflow-hidden shadow-2xl h-[400px]">
-                           <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b955?auto=format&fit=crop&q=80&w=1000" alt="Day in Life" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                           <img src={life}  alt="Day in Life" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
                        </div>
                    </div>
                </div>

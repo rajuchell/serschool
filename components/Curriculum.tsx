@@ -26,7 +26,8 @@ import {
 import Programs from './Programs';
 import AdmissionCta from './AdmissionCta';
 import Testimonials from './Testimonials';
-
+import digital from "../assets/digital.jpg";
+import result from "../assets/result.png";
 const Curriculum: React.FC = () => {
   return (
     <div className="bg-white font-sans animate-in fade-in duration-700">
@@ -64,7 +65,7 @@ const Curriculum: React.FC = () => {
               <div className="w-full lg:w-1/2 relative animate-scale delay-200">
                  <div className="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-[8px] border-white group">
                     <img 
-                       src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=1000" 
+                       src={result} 
                        alt="Students in lab" 
                        className="w-full h-[500px] object-cover transform group-hover:scale-105 transition-transform duration-700"
                     />
@@ -72,15 +73,15 @@ const Curriculum: React.FC = () => {
                  </div>
 
                  {/* Floating Badge - Repositioned to overlay image */}
-                 <div className="absolute -bottom-6 left-6 md:bottom-10 md:left-10 bg-white p-4 pr-8 rounded-2xl shadow-xl border border-gray-100 flex items-center gap-4 animate-in fade-in slide-in-from-bottom-4 duration-1000 z-20">
-                    <div className="w-12 h-12 rounded-full bg-[#0EA5E9] flex items-center justify-center text-white shadow-md">
+                 {/* <div className="absolute -bottom-6 left-6 md:bottom-10 md:left-10 bg-white p-4 pr-8 rounded-2xl shadow-xl border border-gray-100 flex items-center gap-4 animate-in fade-in slide-in-from-bottom-4 duration-1000 z-20">
+                     <div className="w-12 h-12 rounded-full bg-[#0EA5E9] flex items-center justify-center text-white shadow-md">
                        <GraduationCap className="w-6 h-6" />
-                    </div>
+                    </div> 
                     <div>
                         <div className="text-xl font-bold text-gray-900 leading-none">98% Success Rate</div>
                         <div className="text-xs font-medium text-gray-500 mt-1">in Competitive Exams</div>
                     </div>
-                 </div>
+                 </div> */}
               </div>
            </div>
         </div>
@@ -314,7 +315,7 @@ const Curriculum: React.FC = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                {[
                   { title: "Science Labs", desc: "Fully equipped physics, chemistry, and biology laboratories", icon: <FlaskConical className="w-5 h-5" />, img: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=600" },
-                  { title: "Digital Classrooms", desc: "Smart boards and interactive learning technology", icon: <Monitor className="w-5 h-5" />, img: "https://images.unsplash.com/photo-1577896337349-c1731d59846f?auto=format&fit=crop&q=80&w=600" },
+                  { title: "Digital Classrooms", desc: "Smart boards and interactive learning technology", icon: <Monitor className="w-5 h-5" />, img: digital },
                   { title: "Library & Reading Hall", desc: "Extensive collection and quiet study spaces", icon: <Library className="w-5 h-5" />, img: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&q=80&w=600" },
                   { title: "Computer Labs & ICT", desc: "Latest technology for digital learning", icon: <Laptop className="w-5 h-5" />, img: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600" },
                ].map((item, idx) => (

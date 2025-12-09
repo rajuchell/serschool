@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { Menu, X, ArrowRight } from 'lucide-react';
-
+import logo from "../assets/logo.png";
 interface NavbarProps {
   onNavigate?: (page: string) => void;
   currentPage?: string;
@@ -91,15 +91,11 @@ const Navbar: React.FC<NavbarProps> = ({ onNavigate, currentPage = 'home' }) => 
         >
            {/* SVG Logo Icon matching Footer */}
            <div className="relative w-10 h-10 flex-shrink-0">
-              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
-                 <path d="M20 10 L23 18 L32 18 L25 24 L27 32 L20 27 L13 32 L15 24 L8 18 L17 18 Z" fill="#0EA5E9" />
-                 <circle cx="50" cy="25" r="8" fill="#0EA5E9" />
-                 <path d="M50 35 Q 65 35 80 15" stroke="#0EA5E9" strokeWidth="6" strokeLinecap="round" />
-                 <path d="M50 35 Q 35 35 20 15" stroke="#0EA5E9" strokeWidth="6" strokeLinecap="round" />
-                 <path d="M50 35 L 50 65" stroke="#0EA5E9" strokeWidth="6" strokeLinecap="round" />
-                 <path d="M50 65 L 75 90" stroke="#0EA5E9" strokeWidth="6" strokeLinecap="round" />
-                 <path d="M50 65 L 35 85" stroke="#0EA5E9" strokeWidth="6" strokeLinecap="round" />
-              </svg>
+                <img 
+                                             src={logo}
+                                             alt="World Map" 
+                                             className="w-[110%] h-auto object-cover"
+                                           />
            </div>
            
            <div className="flex flex-col leading-none justify-center">

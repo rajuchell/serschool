@@ -91,26 +91,7 @@ const Achievements: React.FC = () => {
 
         {/* Students Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-            {students.map((student, idx) => (
-                <div key={idx} className={`group relative bg-[#333333] rounded-t-none rounded-b-lg shadow-xl overflow-visible flex flex-col animate-on-scroll delay-${(idx+1)*100}`}>
-                    {/* Image */}
-                    <div className="h-72 w-full overflow-hidden relative">
-                       <img src={student.img} alt={student.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                    </div>
-
-                    {/* Content Box */}
-                    <div className="bg-[#333333] p-6 text-center relative pt-10">
-                        {/* Floating Logo Badge */}
-                        <div className="absolute -top-7 left-1/2 transform -translate-x-1/2 bg-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg border-4 border-[#333333] group-hover:scale-110 transition-transform">
-                           <LogoIcon />
-                        </div>
-
-                        <h5 className="font-serif font-bold text-white text-lg uppercase leading-tight mb-1 tracking-wide">{student.name}</h5>
-                        <p className="text-xs font-medium text-white/90 mb-2">{student.marks}</p>
-                        <p className="text-[10px] text-[#0EA5E9] font-bold uppercase tracking-wider">{student.desc}</p>
-                    </div>
-                </div>
-            ))}
+            
         </div>
 
         {/* Bottom Button */}

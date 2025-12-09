@@ -1,6 +1,9 @@
 import React from 'react';
 import { ArrowRight, FlaskConical, BarChart3, BookOpen, Stethoscope, Wrench, Landmark, Briefcase, Scale, Gavel } from 'lucide-react';
-
+import heroImgmain from "../assets/science.jpg";
+import heroImgmain1 from "../assets/commerce.jpg";
+import heroImgmain2 from "../assets/art.jpg";
+import logo from "../assets/logo.png";
 const Programs: React.FC = () => {
   const programs = [
     {
@@ -14,7 +17,7 @@ const Programs: React.FC = () => {
         <Stethoscope key="1" className="w-4 h-4 text-[#D97706]" />, 
         <Wrench key="2" className="w-4 h-4 text-[#D97706]" />
       ],
-      image: "https://picsum.photos/500/350?random=9"
+      image: heroImgmain
     },
     {
       title: "Commerce",
@@ -27,7 +30,7 @@ const Programs: React.FC = () => {
         <Landmark key="1" className="w-4 h-4 text-[#D97706]" />, 
         <Briefcase key="2" className="w-4 h-4 text-[#D97706]" />
       ],
-      image: "https://picsum.photos/500/350?random=10"
+      image: heroImgmain1
     },
     {
       title: "Arts",
@@ -40,7 +43,7 @@ const Programs: React.FC = () => {
         <Landmark key="1" className="w-4 h-4 text-[#D97706]" />, 
         <Scale key="2" className="w-4 h-4 text-[#D97706]" />
       ],
-      image: "https://picsum.photos/500/350?random=11"
+      image: heroImgmain2
     }
   ];
 
@@ -53,12 +56,11 @@ const Programs: React.FC = () => {
           <div className="flex justify-center items-center gap-2 mb-4">
                {/* Small Logo Icon */}
                <div className="text-[#0EA5E9]">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M12 2L14.5 9H21.5L16 13.5L18 20.5L12 16L6 20.5L8 13.5L2.5 9H9.5L12 2Z" fill="currentColor" opacity="0.5"/>
-                      <path d="M16 18L18 12L12 16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                      <circle cx="12" cy="6" r="2" fill="currentColor" />
-                      <path d="M12 9L10 14L7 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
-                  </svg>
+                   <img 
+                                                 src={logo}
+                                                 alt="World Map" 
+                                                 className="w-[110%] h-auto object-cover"
+                                               />
                </div>
                <span className="text-[10px] sm:text-xs font-medium text-[#0EA5E9] tracking-widest uppercase">
                  Clear planning. Better learning.

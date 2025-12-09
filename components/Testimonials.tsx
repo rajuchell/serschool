@@ -1,6 +1,6 @@
 
 import React from 'react';
-
+import logo from "../assets/logo.png";
 const Testimonials: React.FC = () => {
   const testimonials = [
     {
@@ -56,12 +56,11 @@ const Testimonials: React.FC = () => {
          <div className="flex justify-center items-center gap-2 mb-4">
              {/* Icon */}
              <div className="text-[#3B82F6]">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                     <path d="M12 2L14.5 9H21.5L16 13.5L18 20.5L12 16L6 20.5L8 13.5L2.5 9H9.5L12 2Z" fill="currentColor" opacity="0.5"/>
-                     <path d="M16 18L18 12L12 16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                     <circle cx="12" cy="6" r="2" fill="currentColor" />
-                     <path d="M12 9L10 14L7 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
-                </svg>
+                <img 
+                                                                src={logo}
+                                                                alt="World Map" 
+                                                                className="w-[110%] h-auto object-cover"
+                                                              />
              </div>
              <span className="text-[11px] font-bold text-[#6366F1] tracking-widest uppercase font-sans">TESTIMONIAL</span>
          </div>

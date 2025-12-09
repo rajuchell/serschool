@@ -1,29 +1,34 @@
 import React from 'react';
 import { Star } from 'lucide-react';
-
+import heroVideo from "../assets/hero.mp4";
 const Hero: React.FC = () => {
   return (
     <div className="relative w-full">
       {/* Main Banner */}
       <div className="relative h-[500px] lg:h-[600px] w-full overflow-hidden group">
-        <img 
-          src="https://picsum.photos/1920/1080?random=1" 
-          alt="Students graduating" 
-          className="absolute inset-0 w-full h-full object-cover transition-transform duration-[2s] group-hover:scale-105"
-        />
-        <div className="absolute inset-0 bg-secondary/40 mix-blend-multiply"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-        
-        <div className="absolute inset-0 flex flex-col justify-center items-center text-center px-4">
-          <h1 className="text-white font-serif text-3xl md:text-5xl lg:text-6xl font-bold tracking-wide leading-tight max-w-4xl drop-shadow-lg animate-on-scroll is-visible">
-            WHAT DO YOU ASPIRE TO BE <br />
-            <span className="text-white/90">WHEN YOU GRADUATE?</span>
-          </h1>
-          <p className="mt-6 text-white text-lg md:text-xl font-medium max-w-2xl opacity-0 animate-on-scroll delay-200 is-visible translate-y-4">
-            Join the community of learners where dreams turn into achievements.
-          </p>
-        </div>
-      </div>
+  <video
+    src={heroVideo}
+    autoPlay
+    loop
+    muted
+    playsInline
+    className="absolute inset-0 w-full h-full object-cover transition-transform duration-[2s] group-hover:scale-105"
+  ></video>
+
+  <div className="absolute inset-0 bg-secondary/40 mix-blend-multiply"></div>
+  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+
+  <div className="absolute inset-0 flex flex-col justify-center items-center text-center px-4">
+    <h1 className="text-white font-serif text-3xl md:text-5xl lg:text-6xl font-bold tracking-wide leading-tight max-w-4xl drop-shadow-lg animate-on-scroll is-visible">
+      WHAT DO YOU ASPIRE TO BE <br />
+      <span className="text-white/90">WHEN YOU GRADUATE?</span>
+    </h1>
+    <p className="mt-6 text-white text-lg md:text-xl font-medium max-w-2xl opacity-0 animate-on-scroll delay-200 is-visible translate-y-4">
+      Join the community of learners where dreams turn into achievements.
+    </p>
+  </div>
+</div>
+
 
       {/* Ticker Bar */}
       <div className="bg-[#2e2e2e] text-white py-3 overflow-hidden whitespace-nowrap border-b-4 border-[#E11D48]">

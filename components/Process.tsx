@@ -1,5 +1,6 @@
 
 import React from 'react';
+import success from "../assets/success.png";
 import { Layout, Lightbulb, FileText, ClipboardCheck, Award } from 'lucide-react';
 
 const Process: React.FC = () => {
@@ -52,7 +53,8 @@ const Process: React.FC = () => {
                Every student follows a clear academic path designed for PU Board mastery.
              </p>
              <div className="rounded-2xl overflow-hidden shadow-2xl h-[450px] lg:h-[550px] border-4 border-white animate-scale delay-200">
-               <img src="https://picsum.photos/400/800?random=16" alt="Students studying" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+               <img src= {success}
+               alt="Students studying" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
              </div>
           </div>
 

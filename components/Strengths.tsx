@@ -1,6 +1,10 @@
 
 import React from 'react';
 import { ClipboardList, UserCheck, BrainCircuit, ShieldCheck, Plus, ArrowRight } from 'lucide-react';
+import secured from "../assets/strength1.jpeg";
+import secured1 from "../assets/strength2.jpeg";
+import secured2 from "../assets/secured3.jpeg";
+import logo from "../assets/logo.png";
 
 const Strengths: React.FC = () => {
   return (
@@ -8,7 +12,7 @@ const Strengths: React.FC = () => {
         {/* Background Map - Abstract World Map Watermark */}
         <div className="absolute inset-0 z-0 flex items-center justify-center opacity-[0.04] pointer-events-none select-none">
              <img 
-               src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg" 
+               src={"https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg" }
                alt="World Map" 
                className="w-[110%] h-auto object-cover"
              />
@@ -21,12 +25,11 @@ const Strengths: React.FC = () => {
            <div className="flex justify-center items-center gap-2 mb-3">
                {/* Small Logo Icon */}
                <div className="text-[#0EA5E9]">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M12 2L14.5 9H21.5L16 13.5L18 20.5L12 16L6 20.5L8 13.5L2.5 9H9.5L12 2Z" fill="currentColor" opacity="0.5"/>
-                      <path d="M16 18L18 12L12 16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                      <circle cx="12" cy="6" r="2" fill="currentColor" />
-                      <path d="M12 9L10 14L7 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
-                  </svg>
+                  <img 
+                                                                  src={logo}
+                                                                  alt="World Map" 
+                                                                  className="w-[110%] h-auto object-cover"
+                                                                />
                </div>
                <span className="text-[10px] sm:text-xs font-medium text-[#0EA5E9] tracking-widest uppercase">
                  OUR STRENGTHS
@@ -47,7 +50,7 @@ const Strengths: React.FC = () => {
             <div className="relative order-2 md:order-1 transform translate-y-0 md:translate-y-[-40px] z-10 animate-scale delay-200">
                <div className="w-56 h-[340px] md:w-[240px] md:h-[380px] rounded-[100px] overflow-hidden bg-[#E9D5FF] shadow-lg border-4 border-white mx-auto">
                   <img 
-                     src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=400" 
+                     src={secured2} 
                      alt="Female Student" 
                      className="w-full h-full object-cover object-top hover:scale-110 transition-transform duration-700" 
                  />
@@ -78,7 +81,7 @@ const Strengths: React.FC = () => {
                 <div className="w-72 h-[450px] md:w-[340px] md:h-[500px] rounded-[160px] overflow-hidden bg-[#1E40AF] border-[6px] border-white shadow-2xl relative group">
                      <div className="absolute inset-0 bg-gradient-to-b from-blue-700 to-blue-900"></div>
                      <img 
-                        src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&q=80&w=600" 
+                        src={secured} 
                         alt="Male Student" 
                         className="w-full h-full object-cover object-top pt-8 relative z-10 transform group-hover:scale-105 transition-transform duration-700"
                     />
@@ -89,7 +92,7 @@ const Strengths: React.FC = () => {
             <div className="relative order-3 transform translate-y-0 md:translate-y-[-40px] z-10 animate-scale delay-200">
                <div className="w-56 h-[340px] md:w-[240px] md:h-[380px] rounded-[100px] overflow-hidden bg-[#E9D5FF] shadow-lg border-4 border-white mx-auto">
                    <img 
-                     src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=400" 
+                     src={secured1}
                      alt="Female Student" 
                      className="w-full h-full object-cover object-top hover:scale-110 transition-transform duration-700" 
                    />

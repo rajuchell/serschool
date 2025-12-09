@@ -2,6 +2,10 @@ import React from 'react';
 import { Award, Star, ShieldCheck, TrendingUp, BookOpen, UserCheck, CheckCircle2, Presentation, BrainCircuit, Mic, ArrowRight } from 'lucide-react';
 import Testimonials from './Testimonials';
 import AdmissionCta from './AdmissionCta';
+import secured from "../assets/strength1.jpeg";
+import secured1 from "../assets/strength2.jpeg";
+import news1 from "../assets/news1.jpeg";
+import news2 from "../assets/news2.jpeg";
 
 const AchievementsPage: React.FC = () => {
   // Data for sections
@@ -123,35 +127,25 @@ const AchievementsPage: React.FC = () => {
              </p>
 
              {/* Topper Cards Grid */}
-             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                 {heroToppers.map((student, idx) => (
-                    <div key={idx} className={`bg-white rounded-[2rem] p-8 flex flex-col items-center shadow-2xl transform hover:-translate-y-2 transition-transform duration-300 animate-scale delay-${(idx+2)*100}`}>
-                        {/* Image Circle */}
-                        <div className="w-32 h-32 rounded-full border-[3px] border-[#0EA5E9] p-1 mb-5">
-                            <img 
-                              src={student.img} 
-                              alt={student.name} 
-                              className="w-full h-full rounded-full object-cover hover:scale-105 transition-transform"
-                            />
-                        </div>
-                        
-                        {/* Name */}
-                        <h3 className="font-serif font-bold text-2xl text-gray-900 mb-2">
-                           {student.name}
-                        </h3>
-                        
-                        {/* Score */}
-                        <div className="text-4xl font-bold text-[#0EA5E9] mb-4">
-                           {student.score}
-                        </div>
-                        
-                        {/* Badge */}
-                        <span className={`${student.badgeColor} px-6 py-1.5 rounded-full text-sm font-bold uppercase tracking-wide`}>
-                           {student.badge}
-                        </span>
-                    </div>
-                 ))}
-             </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto top-main"  style={{
+    display: "grid",
+    justifyContent: "space-between",
+    justifyItems: "center"
+  }}>
+
+  <img 
+    src={secured}
+    className="w-60 h-60 rounded-full object-cover border-4 border-[#0EA5E9]"
+  />
+
+  <img 
+    src={secured1}
+    className="w-60 h-60 rounded-full object-cover border-4 border-[#0EA5E9]"
+  />
+
+ 
+
+</div>
          </div>
       </div>
 
@@ -211,32 +205,7 @@ const AchievementsPage: React.FC = () => {
 
                        {/* Student Cards */}
                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                          {topStudents.map((student, idx) => (
-                             <div key={idx} className={`group relative overflow-hidden bg-[#333333] shadow-2xl flex flex-col animate-on-scroll delay-${(idx+3)*100}`}>
-                                 {/* Image Container */}
-                                 <div className="relative h-[380px] w-full overflow-hidden">
-                                     <img 
-                                        src={student.img} 
-                                        alt={student.name} 
-                                        className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" 
-                                     />
-                                 </div>
-
-                                 {/* Dark Footer */}
-                                 <div className="bg-[#333333] p-6 pb-8 text-center relative z-20">
-                                     {/* Floating Logo Badge */}
-                                     <div className="absolute -top-8 left-1/2 transform -translate-x-1/2 w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg p-1 group-hover:scale-110 transition-transform">
-                                         <LogoIcon />
-                                     </div>
-
-                                     <div className="mt-8 space-y-1">
-                                        <h3 className="text-white font-serif font-bold text-lg uppercase tracking-wide leading-tight">{student.name}</h3>
-                                        <p className="text-gray-300 font-medium text-sm">{student.marks}</p>
-                                        <p className="text-[#0EA5E9] text-[10px] font-bold uppercase tracking-widest mt-2">{student.tag}</p>
-                                     </div>
-                                 </div>
-                             </div>
-                          ))}
+                          
                        </div>
                    </div>
               </div>
@@ -258,7 +227,7 @@ const AchievementsPage: React.FC = () => {
                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                         <div className="bg-white p-2 rounded-xl shadow-lg border border-gray-100 transform hover:rotate-1 transition-transform duration-300 animate-scale delay-200">
                              <div className="aspect-[4/5] bg-gray-200 rounded-lg overflow-hidden relative group">
-                                <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&q=80&w=600" alt="Poster 1" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                                <img src={news1} alt="Poster 1" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                                 <div className="absolute inset-0 flex items-center justify-center bg-black/50 text-white font-bold text-xl opacity-0 group-hover:opacity-100 transition-opacity">
                                     CONGRATULATIONS
                                 </div>
@@ -266,7 +235,7 @@ const AchievementsPage: React.FC = () => {
                         </div>
                         <div className="bg-white p-2 rounded-xl shadow-lg border border-gray-100 transform hover:-rotate-1 transition-transform duration-300 animate-scale delay-300">
                              <div className="aspect-[4/5] bg-gray-200 rounded-lg overflow-hidden relative group">
-                                <img src="https://images.unsplash.com/photo-1627556592933-ffe99c1cd9eb?auto=format&fit=crop&q=80&w=600" alt="Poster 2" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                                <img src={news2} alt="Poster 2" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                                 <div className="absolute inset-0 flex items-center justify-center bg-black/50 text-white font-bold text-xl opacity-0 group-hover:opacity-100 transition-opacity">
                                     TOP RANKERS
                                 </div>
@@ -281,11 +250,11 @@ const AchievementsPage: React.FC = () => {
                                 <h3 className="text-3xl md:text-5xl font-serif font-bold text-blue-900 mb-2 drop-shadow-sm">SRE INDEPENDENT PU COLLEGE</h3>
                                 <div className="text-xl font-bold text-red-600 bg-white inline-block px-6 py-2 rounded-full mb-6 shadow-md transform rotate-2 animate-pulse">ADMISSIONS OPEN</div>
                                 <div className="flex gap-4 justify-center mt-4">
-                                   {[1,2,3,4,5].map(i => (
+                                   {/* {[1,2,3,4,5].map(i => (
                                        <div key={i} className="w-16 h-16 rounded-full bg-white border-2 border-blue-900 overflow-hidden shadow-lg transform hover:scale-110 transition-transform">
                                            <img src={`https://randomuser.me/api/portraits/women/${i+20}.jpg`} className="w-full h-full object-cover" />
                                        </div>
-                                   ))}
+                                   ))} */}
                                 </div>
                              </div>
                         </div>

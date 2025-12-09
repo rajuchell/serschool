@@ -3,6 +3,19 @@ import React, { useState } from 'react';
 import { Shield, BookOpen, Users, Lightbulb, Heart, TrendingUp, Eye, Target, CheckCircle2, ArrowRight, Monitor, FlaskConical, Library, Laptop, Cctv, Armchair, BarChart, UserCheck, Search, CalendarDays, Trophy, BrainCircuit } from 'lucide-react';
 import AdmissionCta from './AdmissionCta';
 import Testimonials from './Testimonials';
+import about from "../assets/about.png";
+import campus from "../assets/campus1.jpeg";
+import campus1 from "../assets/campus2.jpeg";
+import campus2 from "../assets/campus3.jpeg";
+import campus3 from "../assets/campus4.jpeg";
+import mission from "../assets/mission.jpg";
+import vission from "../assets/vission.jpg";
+import digital from "../assets/digital.jpg";
+import camera from "../assets/camera.jpg";
+import gallery1 from "../assets/gallery1.jpeg";
+import gallery2 from "../assets/gallery2.jpeg";
+import gallery3 from "../assets/gallery3.jpeg";
+import gallery4 from "../assets/gallery4.jpeg";
 
 const About: React.FC = () => {
   const [hoveredObjective, setHoveredObjective] = useState<number | null>(null);
@@ -83,7 +96,7 @@ const About: React.FC = () => {
              <div className="w-full lg:w-1/2 animate-scale delay-200">
                 <div className="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-[8px] border-white aspect-[4/3]">
                    <img 
-                     src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1000" 
+                     src={about}
                      alt="SRE Campus Life" 
                      className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700" 
                    />
@@ -135,11 +148,14 @@ const About: React.FC = () => {
                {/* Image Grid */}
                <div className="w-full lg:w-1/2 grid grid-cols-2 gap-4">
                   <div className="space-y-4 mt-8 animate-on-scroll delay-200">
-                     <img src="https://images.unsplash.com/photo-1577896337349-c1731d59846f?auto=format&fit=crop&q=80&w=400" className="rounded-2xl shadow-lg w-full h-48 object-cover hover:scale-105 transition-transform duration-500" alt="Story 1" />
-                     <img src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?auto=format&fit=crop&q=80&w=400" className="rounded-2xl shadow-lg w-full h-64 object-cover hover:scale-105 transition-transform duration-500" alt="Story 2" />
+                     <img src={campus}
+                      className="rounded-2xl shadow-lg w-full h-48 object-cover hover:scale-105 transition-transform duration-500" alt="Story 1" />
+                     <img src={campus1}
+                      className="rounded-2xl shadow-lg w-full h-64 object-cover hover:scale-105 transition-transform duration-500" alt="Story 2" />
                   </div>
                   <div className="space-y-4 animate-on-scroll delay-300">
-                     <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=400" className="rounded-2xl shadow-lg w-full h-64 object-cover hover:scale-105 transition-transform duration-500" alt="Story 3" />
+                     <img src={campus2}
+                     className="rounded-2xl shadow-lg w-full h-64 object-cover hover:scale-105 transition-transform duration-500" alt="Story 3" />
                      <div className="bg-[#E11D48] rounded-2xl p-6 flex flex-col justify-center items-center text-center text-white h-48 shadow-lg hover:bg-[#BE123C] transition-colors">
                         <div className="bg-white/20 p-3 rounded-full mb-3">
                            <AwardIcon className="w-8 h-8 text-white" />
@@ -159,7 +175,8 @@ const About: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                {/* Vision Card */}
                <div className="relative h-[400px] rounded-[2.5rem] overflow-hidden group animate-on-scroll">
-                  <img src="https://images.unsplash.com/photo-1427504746696-ea5abc71a380?auto=format&fit=crop&q=80&w=800" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Vision" />
+                  <img src={vission}
+                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Vision" />
                   <div className="absolute inset-0 bg-[#0EA5E9]/80 mix-blend-multiply"></div>
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                   <div className="absolute bottom-0 left-0 p-10 text-white">
@@ -175,7 +192,8 @@ const About: React.FC = () => {
 
                {/* Mission Card */}
                <div className="relative h-[400px] rounded-[2.5rem] overflow-hidden group animate-on-scroll delay-200">
-                  <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b955?auto=format&fit=crop&q=80&w=800" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Mission" />
+                  <img src={mission}
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Mission" />
                   <div className="absolute inset-0 bg-[#166534]/80 mix-blend-multiply"></div>
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                   <div className="absolute bottom-0 left-0 p-10 text-white">
@@ -379,11 +397,11 @@ const About: React.FC = () => {
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                   {[
-                      { title: "Digital Classrooms", desc: "Smart boards & structured seating for enhanced learning experience", icon: <Monitor className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1577896337349-c1731d59846f?auto=format&fit=crop&q=80&w=600" },
+                      { title: "Digital Classrooms", desc: "Smart boards & structured seating for enhanced learning experience", icon: <Monitor className="w-6 h-6" />, img: digital },
                       { title: "Science Laboratories", desc: "Modern equipment for physics, chemistry & biology experiments", icon: <FlaskConical className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=600" },
                       { title: "Library & Reading Hall", desc: "Quiet, resource-rich space for focused study and research", icon: <Library className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&q=80&w=600" },
                       { title: "Computer Labs", desc: "ICT-enabled research & project learning facilities", icon: <Laptop className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600" },
-                      { title: "CCTV & Safety", desc: "24x7 surveillance ensuring clean and safe campus environment", icon: <Cctv className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1504384308090-c54be3852f92?auto=format&fit=crop&q=80&w=600" },
+                      { title: "CCTV & Safety", desc: "24x7 surveillance ensuring clean and safe campus environment", icon: <Cctv className="w-6 h-6" />, img: camera },
                       { title: "Study Zones", desc: "Peaceful spots designed for after-class work and reflection", icon: <Armchair className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=600" },
                   ].map((item, idx) => (
                       <div key={idx} className={`bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl transition-all group animate-scale delay-${(idx % 3)*100}`}>
@@ -486,20 +504,24 @@ const About: React.FC = () => {
              </div>
 
              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
-                 {[1,2,3,4].map((i) => (
-                    <div key={i} className={`rounded-xl overflow-hidden h-48 md:h-64 shadow-md group relative animate-scale delay-${(i % 4)*100}`}>
-                        <img 
-                           src={`https://picsum.photos/400/600?random=${20+i}`} 
-                           alt="Gallery" 
-                           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" 
-                        />
-                        <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
-                        <div className="absolute bottom-4 right-4 bg-white/20 backdrop-blur-md p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
-                            <Search className="w-4 h-4 text-white" />
-                        </div>
-                    </div>
-                 ))}
-             </div>
+  {galleryImages.map((img, i) => (
+    <div
+      key={i}
+      className={`rounded-xl overflow-hidden h-48 md:h-64 shadow-md group relative animate-scale delay-${(i % 4) * 100}`}
+    >
+      <img
+        src={img}
+        alt={`Gallery ${i + 1}`}
+        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+      />
+      <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
+      <div className="absolute bottom-4 right-4 bg-white/20 backdrop-blur-md p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+        <Search className="w-4 h-4 text-white" />
+      </div>
+    </div>
+  ))}
+</div>
+
 
              <div className="flex justify-center animate-scale delay-300">
                 <button 
@@ -529,5 +551,6 @@ const AwardIcon = ({className = "w-5 h-5"}) => (
       <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
    </svg>
 )
+const galleryImages = [gallery1, gallery2, gallery3, gallery4];
 
 export default About;

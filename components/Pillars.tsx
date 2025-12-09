@@ -1,7 +1,11 @@
 
 import React from 'react';
 import { Settings, User, Lightbulb, Sprout } from 'lucide-react';
-
+import heroImgset from "../assets/structure.jpeg";
+import heroImgset1 from "../assets/mentor.jpeg";
+import heroImgset2 from "../assets/innov.jpeg";
+import heroImgset3 from "../assets/holistic.jpeg";
+import logo from "../assets/logo.png";
 const Pillars: React.FC = () => {
   const pillars = [
     {
@@ -9,28 +13,28 @@ const Pillars: React.FC = () => {
       desc: "Systematic approach to learning with well-defined processes and measurable outcomes",
       icon: <Settings className="w-6 h-6 text-[#0EA5E9]" strokeWidth={2} />,
       bgColor: "bg-[#E0F2FE]", // Sky 100
-      image: "https://picsum.photos/400/300?random=5"
+      image: heroImgset
     },
     {
       title: "Mentorship & Discipline",
       desc: "Dedicated mentors fostering character development alongside academic growth",
       icon: <User className="w-6 h-6 text-[#E11D48]" strokeWidth={2} />,
       bgColor: "bg-[#FFE4E6]", // Rose 100
-      image: "https://picsum.photos/400/300?random=6"
+      image: heroImgset1
     },
     {
       title: "Innovation in Learning",
       desc: "Modern teaching methodologies combined with traditional values for effective learning",
       icon: <Lightbulb className="w-6 h-6 text-[#0EA5E9]" strokeWidth={2} />,
       bgColor: "bg-[#E0F2FE]",
-      image: "https://picsum.photos/400/300?random=7"
+      image: heroImgset2
     },
     {
       title: "Holistic Growth",
       desc: "Comprehensive development focusing on academics, character, and life skills",
       icon: <Sprout className="w-6 h-6 text-[#E11D48]" strokeWidth={2} />,
       bgColor: "bg-[#FFE4E6]",
-      image: "https://picsum.photos/400/300?random=8"
+      image: heroImgset3
     }
   ];
 
@@ -51,12 +55,17 @@ const Pillars: React.FC = () => {
           <div className="flex justify-center items-center gap-2 mb-4">
                {/* Small Logo Icon */}
                <div className="text-[#0EA5E9]">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                   <img 
+                               src={logo}
+                               alt="World Map" 
+                               className="w-[110%] h-auto object-cover"
+                             />
+                  {/* <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
                       <path d="M12 2L14.5 9H21.5L16 13.5L18 20.5L12 16L6 20.5L8 13.5L2.5 9H9.5L12 2Z" fill="currentColor" opacity="0.5"/>
                       <path d="M16 18L18 12L12 16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
                       <circle cx="12" cy="6" r="2" fill="currentColor" />
                       <path d="M12 9L10 14L7 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
-                  </svg>
+                  </svg> */}
                </div>
                <span className="text-[10px] sm:text-xs font-medium text-[#0EA5E9] tracking-widest uppercase">
                  Clear planning. Better learning.

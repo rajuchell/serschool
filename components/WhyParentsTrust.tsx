@@ -1,4 +1,8 @@
 import React from 'react';
+import heroImg from "../assets/set1.jpeg";
+import heroImg1 from "../assets/set2.jpeg";
+import heroImg2 from "../assets/set3.jpeg";
+import logo from "../assets/logo.png";
 import { Check, FlaskConical, Eye, ShieldCheck, UserRound, ArrowRight } from 'lucide-react';
 
 const WhyParentsTrust: React.FC = () => {
@@ -40,7 +44,7 @@ const WhyParentsTrust: React.FC = () => {
              {/* Large Tall Image */}
              <div className="w-1/2">
                 <img 
-                  src="https://picsum.photos/400/800?random=101" 
+                  src={heroImg}
                   alt="Campus Walkway" 
                   className="w-full h-full object-cover rounded-3xl shadow-sm hover:scale-[1.02] transition-transform duration-500"
                   style={{ minHeight: '600px' }}
@@ -57,14 +61,14 @@ const WhyParentsTrust: React.FC = () => {
 
                 {/* Top Small Image */}
                 <img 
-                  src="https://picsum.photos/400/400?random=102" 
+                  src={heroImg1}
                   alt="Students Learning" 
                   className="w-full aspect-square object-cover rounded-3xl shadow-sm hover:scale-105 transition-transform duration-500"
                 />
 
                 {/* Bottom Small Image */}
                 <img 
-                  src="https://picsum.photos/400/400?random=103" 
+                  src={heroImg2} 
                   alt="Library" 
                   className="w-full aspect-square object-cover rounded-3xl shadow-sm hover:scale-105 transition-transform duration-500"
                 />
@@ -77,11 +81,16 @@ const WhyParentsTrust: React.FC = () => {
              <div className="flex items-center gap-2 mb-6 animate-on-scroll">
                  <div className="text-[#0EA5E9]">
                     {/* Abstract person icon similar to logo */}
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    {/* <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="12" cy="4" r="3" />
                         <path d="M12 21L12 11" stroke="currentColor" strokeWidth="3" />
                         <path d="M8 8L16 8" stroke="currentColor" strokeWidth="2" />
-                    </svg>
+                    </svg> */}
+                    <img 
+               src={logo}
+               alt="World Map" 
+               className="w-[110%] h-auto object-cover"
+             />
                  </div>
                  <span className="text-[10px] sm:text-xs font-medium text-[#0EA5E9] uppercase tracking-wider">SRE Independent PU College</span>
              </div>
