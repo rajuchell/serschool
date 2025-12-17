@@ -1,6 +1,6 @@
 
 import React from 'react';
-import success from "../assets/success.png";
+import success from "../assets/success.jpg";
 import { Layout, Lightbulb, FileText, ClipboardCheck, Award } from 'lucide-react';
 
 const Process: React.FC = () => {

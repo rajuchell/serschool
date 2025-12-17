@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { Shield, BookOpen, Users, Lightbulb, Heart, TrendingUp, Eye, Target, CheckCircle2, ArrowRight, Monitor, FlaskConical, Library, Laptop, Cctv, Armchair, BarChart, UserCheck, Search, CalendarDays, Trophy, BrainCircuit } from 'lucide-react';
 import AdmissionCta from './AdmissionCta';
 import Testimonials from './Testimonials';
-import about from "../assets/about.png";
+import about from "../assets/about.jpg";
 import campus from "../assets/campus1.jpeg";
 import campus1 from "../assets/campus2.jpeg";
 import campus2 from "../assets/campus3.jpeg";
@@ -16,7 +16,7 @@ import gallery1 from "../assets/gallery1.jpeg";
 import gallery2 from "../assets/gallery2.jpeg";
 import gallery3 from "../assets/gallery3.jpeg";
 import gallery4 from "../assets/gallery4.jpeg";
-
+import library from "../assets/library.jpg";
 const About: React.FC = () => {
   const [hoveredObjective, setHoveredObjective] = useState<number | null>(null);
 
@@ -399,7 +399,7 @@ const About: React.FC = () => {
                   {[
                       { title: "Digital Classrooms", desc: "Smart boards & structured seating for enhanced learning experience", icon: <Monitor className="w-6 h-6" />, img: digital },
                       { title: "Science Laboratories", desc: "Modern equipment for physics, chemistry & biology experiments", icon: <FlaskConical className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=600" },
-                      { title: "Library & Reading Hall", desc: "Quiet, resource-rich space for focused study and research", icon: <Library className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&q=80&w=600" },
+                      { title: "Library & Reading Hall", desc: "Quiet, resource-rich space for focused study and research", icon: <Library className="w-6 h-6" />, img: library },
                       { title: "Computer Labs", desc: "ICT-enabled research & project learning facilities", icon: <Laptop className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600" },
                       { title: "CCTV & Safety", desc: "24x7 surveillance ensuring clean and safe campus environment", icon: <Cctv className="w-6 h-6" />, img: camera },
                       { title: "Study Zones", desc: "Peaceful spots designed for after-class work and reflection", icon: <Armchair className="w-6 h-6" />, img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=600" },

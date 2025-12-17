@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Settings, User, Lightbulb, Sprout } from 'lucide-react';
-import heroImgset from "../assets/structure.jpeg";
+import heroImgset from "../assets/structure.jpg";
 import heroImgset1 from "../assets/mentor.jpeg";
 import heroImgset2 from "../assets/innov.jpeg";
 import heroImgset3 from "../assets/holistic.jpeg";

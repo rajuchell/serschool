@@ -27,7 +27,8 @@ import Programs from './Programs';
 import AdmissionCta from './AdmissionCta';
 import Testimonials from './Testimonials';
 import digital from "../assets/digital.jpg";
-import result from "../assets/result.png";
+import result from "../assets/result.jpg";
+import library from "../assets/library.jpg";
 const Curriculum: React.FC = () => {
   return (
     <div className="bg-white font-sans animate-in fade-in duration-700">
@@ -316,7 +317,7 @@ const Curriculum: React.FC = () => {
                {[
                   { title: "Science Labs", desc: "Fully equipped physics, chemistry, and biology laboratories", icon: <FlaskConical className="w-5 h-5" />, img: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=600" },
                   { title: "Digital Classrooms", desc: "Smart boards and interactive learning technology", icon: <Monitor className="w-5 h-5" />, img: digital },
-                  { title: "Library & Reading Hall", desc: "Extensive collection and quiet study spaces", icon: <Library className="w-5 h-5" />, img: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&q=80&w=600" },
+                  { title: "Library & Reading Hall", desc: "Extensive collection and quiet study spaces", icon: <Library className="w-5 h-5" />, img: library },
                   { title: "Computer Labs & ICT", desc: "Latest technology for digital learning", icon: <Laptop className="w-5 h-5" />, img: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600" },
                ].map((item, idx) => (
                   <div key={idx} className={`bg-white rounded-[2rem] overflow-hidden shadow-lg hover:shadow-2xl transition-all border border-gray-100 group animate-scale delay-${(idx+1)*100}`}>
