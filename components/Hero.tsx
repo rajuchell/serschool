@@ -14,7 +14,6 @@ const Hero: React.FC = () => {
     playsInline
     className="absolute inset-0 w-full h-full object-cover transition-transform duration-[2s] group-hover:scale-105"
   ></video>
-
   <div className="absolute inset-0 bg-secondary/40 mix-blend-multiply"></div>
   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
 
@@ -45,7 +44,6 @@ const Hero: React.FC = () => {
          </div>
       </div>
     </div>
-  );
-};
+  );};
 
 export default Hero;
