@@ -2,6 +2,7 @@
 import React from 'react';
 import banner from "../assets/banner1.png";
 import banner1 from "../assets/banner2.png";
+import banner2 from "../assets/sre11.jpeg";
 
 const Posters: React.FC = () => {
   return (
@@ -21,6 +22,14 @@ const Posters: React.FC = () => {
         <div className="w-full rounded-xl overflow-hidden animate-scale delay-200">
           <img
             src={banner1}
+            alt="Poster 2"
+            className="w-full h-64 md:h-auto object-cover rounded-xl"
+          />
+        </div>
+         {/* Poster 2 */}
+        <div className="w-full rounded-xl overflow-hidden animate-scale delay-200">
+          <img
+            src={banner2}
             alt="Poster 2"
             className="w-full h-64 md:h-auto object-cover rounded-xl"
           />

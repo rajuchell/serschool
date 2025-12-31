@@ -1,5 +1,6 @@
 
 import React from 'react';
+import strong from "../assets/sre14.jpeg";
 import { FileText, ArrowRight } from 'lucide-react';
 
 const SplitCta: React.FC = () => {
@@ -51,7 +52,7 @@ const SplitCta: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-t sm:bg-gradient-to-r from-[#333333] via-[#333333]/30 to-transparent z-10"></div>
                 {/* Image: Professional woman with glasses */}
                 <img 
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600" 
+                  src={strong} 
                   alt="Academic Excellence" 
                   className="w-full h-full object-cover object-top sm:object-center transform group-hover:scale-105 transition-transform duration-700" 
                 />

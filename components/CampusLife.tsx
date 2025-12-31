@@ -25,6 +25,10 @@ import gallery1 from "../assets/gallery1.jpeg";
 import gallery2 from "../assets/gallery2.jpeg";
 import gallery3 from "../assets/gallery3.jpeg";
 import gallery4 from "../assets/gallery4.jpeg";
+import gallery5 from "../assets/sre2.jpeg";
+import gallery6 from "../assets/sre10.jpeg";
+import gallery7 from "../assets/sre9.jpeg";
+import gallery8 from "../assets/sre6.jpeg";
 import life from "../assets/life.jpeg";
 import activity1 from "../assets/activity1.jpg";
 import activity2 from "../assets/activity2.jpg";
@@ -53,7 +57,8 @@ const CampusLife: React.FC = () => {
     gallery1,
     gallery2,
     gallery3,
-    gallery4
+    gallery4,
+    gallery5,gallery6, gallery7, gallery8
   ];
   const activityImages = [
   activity1,

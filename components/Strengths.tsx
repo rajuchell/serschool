@@ -3,7 +3,7 @@ import React from 'react';
 import { ClipboardList, UserCheck, BrainCircuit, ShieldCheck, Plus, ArrowRight } from 'lucide-react';
 import secured from "../assets/strength1.jpeg";
 import secured1 from "../assets/strength2.jpeg";
-import secured2 from "../assets/secured3.jpeg";
+import secured2 from "../assets/sre12.jpeg";
 import logo from "../assets/logo.png";
 
 const Strengths: React.FC = () => {

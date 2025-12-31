@@ -5,9 +5,8 @@ import AdmissionCta from './AdmissionCta';
 import Testimonials from './Testimonials';
 import about from "../assets/about.jpg";
 import campus from "../assets/campus1.jpeg";
-import campus1 from "../assets/campus2.jpeg";
+import campus1 from "../assets/sre4.jpeg";
 import campus2 from "../assets/campus3.jpeg";
-import campus3 from "../assets/campus4.jpeg";
 import mission from "../assets/mission.jpg";
 import vission from "../assets/vission.jpg";
 import digital from "../assets/digital.jpg";
@@ -16,7 +15,12 @@ import gallery1 from "../assets/gallery1.jpeg";
 import gallery2 from "../assets/gallery2.jpeg";
 import gallery3 from "../assets/gallery3.jpeg";
 import gallery4 from "../assets/gallery4.jpeg";
+import gallery5 from "../assets/sre2.jpeg";
+import gallery6 from "../assets/sre10.jpeg";
+import gallery7 from "../assets/sre9.jpeg";
+import gallery8 from "../assets/sre6.jpeg";
 import library from "../assets/library.jpg";
+import guide from "../assets/sre3.jpeg";
 const About: React.FC = () => {
   const [hoveredObjective, setHoveredObjective] = useState<number | null>(null);
 
@@ -336,7 +340,7 @@ const About: React.FC = () => {
                  <div className="w-full lg:w-1/2 animate-on-scroll">
                     <div className="relative rounded-[2rem] overflow-hidden shadow-2xl">
                        <img 
-                           src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80&w=800" 
+                           src={guide} 
                            alt="Leadership Team" 
                            className="w-full h-full object-cover"
                        />
@@ -551,6 +555,6 @@ const AwardIcon = ({className = "w-5 h-5"}) => (
       <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
    </svg>
 )
-const galleryImages = [gallery1, gallery2, gallery3, gallery4];
+const galleryImages = [gallery1, gallery2, gallery3, gallery4,gallery5,gallery6, gallery7, gallery8];
 
 export default About;
